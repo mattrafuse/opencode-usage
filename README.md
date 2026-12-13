@@ -48,3 +48,17 @@ ln -sfn ~/repos/opencode-usage ~/.config/opencode/plugins/opencode-usage
 OpenCode discovers the directory under `~/.config/opencode/plugins/` and
 loads both entrypoints from `package.json` exports. Restart the TUI (or
 `touch src/tui.tsx` and restart the service) after changes.
+
+## Install (from GitHub)
+
+Add the plugin to your `opencode.jsonc`:
+
+```jsonc
+{
+  "plugins": ["github:mattrafuse/opencode-usage"]
+}
+```
+
+## License
+
+MIT — see [LICENSE](./LICENSE).
